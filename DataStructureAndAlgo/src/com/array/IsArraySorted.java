@@ -3,7 +3,7 @@ package com.array;
 public class IsArraySorted {
 
 	public static void main(String[] args) {
-		int a[]={10,12,17,45};
+		int[] a ={10,12,17,45};
 		if(isArraySorted(a))
 			System.out.println("yes");
 		else
